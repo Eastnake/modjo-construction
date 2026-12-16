@@ -380,5 +380,20 @@
 		.project-image-two { background-image: url("source/roof-renovation-from-pdf.jpg"); }
 		.project-image-three { background-image: url("source/pickleball-court-from-pdf.jpg"); }
 		.project-image-four { background-image: url("source/cabinet-tiling-from-pdf.jpg"); }
+		.process-list { border-top: 0; }
+		.process-list li { min-height: 122px; grid-template-columns: 58px minmax(0, 1fr) 28px; gap: 20px; padding: 18px 22px; border-top: 1px solid #cbd2d8; border-bottom: 0; border-left: 3px solid transparent; background: #ffffff; transition: background-color .18s ease, border-color .18s ease; }
+		.process-list li:last-child { border-bottom: 1px solid #cbd2d8; }
+		.process-list li:hover { border-left-color: var(--yellow); background: #fbfcfd; }
+		.process-number { display: flex; width: 46px; height: 46px; align-items: center; justify-content: center; align-self: center; padding: 0; background: var(--yellow); color: var(--navy); font-size: 18px; font-weight: 800; }
+		.process-list h3 { margin-bottom: 8px; color: var(--navy); font-size: 20px; }
+		.process-list p { max-width: 780px; color: #3f4b55; font-size: 15px; line-height: 1.65; }
+		.process-arrow { color: var(--navy); font-size: 22px; }
+		@media (max-width: 680px) {
+			.process-list li { min-height: 104px; grid-template-columns: 40px minmax(0, 1fr) 20px; gap: 12px; padding: 15px 11px; }
+			.process-number { width: 36px; height: 36px; font-size: 14px; }
+			.process-list h3 { margin-bottom: 6px; font-size: 17px; }
+			.process-list p { font-size: 14px; }
+			.process-arrow { font-size: 18px; }
+		}
 
 
